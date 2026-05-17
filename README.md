@@ -1,4 +1,4 @@
-# instructor Doramagic Pack
+# Instructor AI Context Pack for Claude Code, Codex, Cursor, and Aider
 
 Pack version: `v1.0.0` · Last updated: `2026-05-14`
 
@@ -10,7 +10,7 @@ Languages: English | [中文](./README.zh-CN.md)
 
 Structured output is not reliable until invalid output has a recovery path.
 
-This is an independent capability pack for 567-labs/instructor: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into an AI coding agent.
+This is an independent AI context resource pack for 567-labs/instructor.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 > This is an independent capability pack. It is not affiliated with or endorsed by 567-labs/instructor unless explicitly stated.
 
@@ -25,7 +25,8 @@ Quick links:
 
 ## When This Helps
 
-Use this pack when you want an AI agent to make Instructor usable as a structured-output reliability pack with schema checks, retry boundaries, and recovery rules for invalid or overfit LLM outputs without pretending the upstream tool is already installed, verified, or officially endorsed.
+Use this pack when you want an AI coding agent to understand the upstream project context, setup boundaries, common pitfalls, and verification steps before it edits files, installs dependencies, or claims the tool is ready.
+
 
 ## What You Get
 
