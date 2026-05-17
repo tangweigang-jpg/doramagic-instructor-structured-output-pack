@@ -10,7 +10,7 @@ Languages: English | [中文](./README.zh-CN.md)
 
 Structured output is not reliable until invalid output has a recovery path.
 
-This is an independent AI context resource pack for 567-labs/instructor.: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
+This is an independent AI context resource pack for 567-labs/instructor: host instructions, prompt preview, evals, pitfalls, and recovery rules you can load into Claude Code, Codex, Cursor, Aider, and other AI coding agents.
 
 > This is an independent capability pack. It is not affiliated with or endorsed by 567-labs/instructor unless explicitly stated.
 
